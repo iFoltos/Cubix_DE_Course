@@ -1,0 +1,14 @@
+.venv
+.vscode
+AWS/Data
+1. Week
+2. Week
+3. Week
+4. Week
+5. Week
+Course materials
+.ipynb_checkpoints
+AWS/Homeworks
+AWS/master_datas
+.env
+.DS_Store
