@@ -73,6 +73,24 @@ The analysis covers 442,062 trips over 24 days (6–29 October 2026). All 8 rain
 
 The sample is small and several rainy days had very little rain, so these numbers show a pattern in this period, not a proven effect of rain.
 
+### Rainy vs. dry weekdays
+
+![Average trips, revenue and miles on dry and rainy weekdays](images/weekday_averages.png)
+
+![Average number of trips by day of the week on dry and rainy days](images/trips_by_weekday.png)
+
+![Average number of trips by hour on dry and rainy weekdays](images/trips_by_hour.png)
+
+![Average total, distance, duration and tip per trip on dry and rainy weekdays](images/averages_per_trip.png)
+
+### Busiest days
+
+![Top 10 days by number of trips](images/top_days_trips.png)
+
+![Top 10 days by revenue](images/top_days_revenue.png)
+
+![Top 10 days by miles travelled](images/top_days_miles.png)
+
 ## Setup
 
 The project uses Python 3.14.
