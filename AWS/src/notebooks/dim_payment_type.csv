@@ -1,0 +1,8 @@
+payment_type_id,payment_type
+1,Mobile
+2,Credit Card
+3,Cash
+4,No Charge
+5,Unknown
+6,Prcard
+7,Dispute

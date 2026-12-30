@@ -12,3 +12,5 @@ AWS/Homeworks
 AWS/src/master_datas
 .env
 .DS_Store
+packages_for_lambda
+AWS/src/notebooks/.env
